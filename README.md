@@ -95,3 +95,7 @@ CI checks document changes and protects committed decisions, audit reports and b
 ## License
 
 [MIT](LICENSE)
+
+## 文書変更時の CI
+
+[CI](.github/workflows/ci.yml) は、README、CONTRIBUTING、調査などの文書だけを更新したときに Rust のビルドとテストを省く。差分と ADR・記録の検査は続ける。

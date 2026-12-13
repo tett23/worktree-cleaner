@@ -134,3 +134,7 @@ PR のマージコミットがローカルにないときは、そのコミッ�
 ## ADR の検査
 
 CI は adr-guard v0.14.0 で ADR を検査する（[ADR 0015](adr/0015-update-adr-guard-to-v0.14.0.md)）。
+
+## 文書変更時の CI
+
+[CI](../.github/workflows/ci.yml) は、README、CONTRIBUTING、調査などの文書だけを更新したときに Rust のビルドとテストを省く。差分と ADR・記録の検査は続ける。
