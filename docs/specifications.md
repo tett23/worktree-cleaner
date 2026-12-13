@@ -130,3 +130,7 @@ gh が失敗したときは、標準エラーの最初の空でない行を、�
 PR のマージコミットがローカルにないときは、そのコミット ID と PR の URL を示し、origin の fetch を促す。
 理由の文言は、判定に影響しない。
 詳細は [ADR 0007](adr/0007-explain-keep-reasons-by-cause.md) に記載する。
+
+## ADR の検査
+
+CI は adr-guard v0.14.0 で ADR を検査する（[ADR 0015](adr/0015-update-adr-guard-to-v0.14.0.md)）。
